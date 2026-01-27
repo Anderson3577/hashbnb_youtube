@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 const Login = () => {
   return (
     <section className='flex items-center'>
-        <div className='mx-auto flex flex-col items-center  mx-auto max-w-96 w-full gap-4' >
+        <div className='mx-auto flex flex-col items-center   max-w-96 w-full gap-4' >
           <h1 className='text-3xl font-bold'>Faça seu login</h1>
            
             <form className='flex flex-col w-full gap-2'>
